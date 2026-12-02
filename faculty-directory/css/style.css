@@ -1,0 +1,121 @@
+:root {
+  --green: #12806f;
+  --green-dark: #0b5e50;
+  --teal: #1fb2b8;
+  --green-light: #e7f5f1;
+  --gray: #4a5055;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Tahoma", "Arial", sans-serif;
+  background-color: var(--green-light);
+  color: var(--gray);
+  line-height: 1.8;
+}
+
+/* الهيدر */
+.header {
+  background-color: #fff;
+  text-align: center;
+  padding: 20px 15px;
+  border-bottom: 4px solid var(--teal);
+}
+
+.logo-box {
+  margin: 0 auto 10px;
+}
+
+.logo-box img {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+
+.header h1 {
+  color: var(--green-dark);
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+/* شريط التنقل */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: #fff;
+  background-color: var(--green);
+  text-decoration: none;
+  padding: 6px 20px;
+  border-radius: 20px;
+  transition: background 0.3s;
+}
+
+.nav a:hover {
+  background-color: var(--teal);
+}
+
+/* الأقسام */
+.section {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.section h2 {
+  color: var(--green);
+  margin-bottom: 10px;
+  border-bottom: 3px solid var(--teal);
+  display: inline-block;
+}
+
+.intro {
+  margin-bottom: 20px;
+}
+
+/* البطاقات */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid var(--green);
+}
+
+.card h3 {
+  color: #3a3f43; /* رمادي داكن */
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 15px;
+  word-break: break-word;
+}
+
+/* الفوتر */
+.footer {
+  background-color: var(--green-dark);
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+}
